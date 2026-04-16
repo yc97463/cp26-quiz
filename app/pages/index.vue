@@ -7,6 +7,10 @@ const switchLocalePath = useSwitchLocalePath()
 definePageMeta({
   layout: 'empty',
 })
+
+useHead({
+  title: '開源人年會 YAYA!',
+})
 </script>
 
 <template>
